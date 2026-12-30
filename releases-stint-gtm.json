@@ -3,6 +3,21 @@
   "product": "stint-gtm",
   "releases": [
     {
+      "device_version": "GTM005",
+      "display_version": "1.0.0",
+      "published_at": "2026-12-29T14:08:06Z",
+      "source_commit": "53983f73037da149f97da284256c598a6e6c662d",
+      "channel": "beta",
+      "notes": "STINT GTM 1.0.0 測試頻道：支援車用 OBD 轉接器、遙控車模式、自訂錶面底圖",
+      "artifact": {
+        "filename": "GTM005.bin",
+        "device_ota_filename": "EOC5L.BIN",
+        "bytes": 1479752,
+        "sha256": "7c16996d0af4df1814611602d4847b614eca1e4347ee49e2cd810c59afd12607",
+        "url": "https://github.com/Brad-Cat/cr-racing-firmware/releases/download/GTM005/GTM005.bin"
+      }
+    },
+    {
       "device_version": "GTM003",
       "display_version": "0.0.3",
       "published_at": "2026-09-23T09:43:11Z",
